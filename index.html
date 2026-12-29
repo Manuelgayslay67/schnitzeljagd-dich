@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101510">
+<title>Jakob Schnitzeljagd</title>
+<style>
+:root{--bg:#0d110e;--panel:#171e18;--panel2:#202a21;--line:#344336;--green:#a4f04b;--green2:#70c92e;--text:#eef4e9;--muted:#aab7a5;--orange:#ffb347;--red:#ff7777}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -20%,#2b4425 0,transparent 42%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{border-bottom:1px solid var(--line);background:#101610eF;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+.top{max-width:1120px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.3px;font-size:19px}.logo{width:38px;height:38px;border-radius:11px;background:linear-gradient(145deg,var(--green),#4e8c24);color:#14200d;display:grid;place-items:center;font-size:22px;box-shadow:0 0 24px #a4f04b35}
+.badge{font-size:11px;color:var(--green);border:1px solid #668b45;padding:4px 8px;border-radius:5px;letter-spacing:1px;font-weight:800}
+main{max-width:1120px;margin:30px auto;padding:0 22px 60px}.hero{padding:28px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(120deg,#1b281b,#151b16 65%);position:relative;overflow:hidden}.hero:after{content:"✦";position:absolute;right:35px;top:-35px;font-size:180px;color:#a4f04b0c}.eyebrow{color:var(--green);font-weight:800;letter-spacing:2px;font-size:11px}.hero h1{font-size:clamp(28px,5vw,43px);line-height:1.08;margin:8px 0}.hero p{color:var(--muted);max-width:650px;margin:10px 0 0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.stat,.card{background:var(--panel);border:1px solid var(--line);border-radius:13px}.stat{padding:15px}.stat b{display:block;font-size:23px;color:var(--green)}.stat span{color:var(--muted);font-size:12px}
+.progress-card{padding:17px 19px;margin:16px 0 22px;background:#141b14;border:1px solid var(--line);border-radius:13px}.progress-head{display:flex;justify-content:space-between;gap:12px;font-weight:800}.progress-head strong{color:var(--green)}.track{height:12px;border-radius:20px;background:#303b30;overflow:hidden;margin-top:12px}.fill{height:100%;width:0;background:linear-gradient(90deg,#6ebd2c,var(--green));border-radius:20px;transition:width .3s;box-shadow:0 0 15px #a4f04b55}
+.layout{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.card{padding:20px}.card h2{margin:0 0 5px;font-size:19px}.sub{color:var(--muted);font-size:13px;margin:0 0 17px}.stops{display:grid;gap:10px}.stop{border:1px solid var(--line);background:#121812;border-radius:10px;padding:13px;display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:center}.num{width:31px;height:31px;border-radius:8px;background:#2c392b;color:var(--green);display:grid;place-items:center;font-weight:900}.stop.done{border-color:#648d3f;background:#1a2718}.stop.done .num{background:var(--green);color:#14200d}.stop h3{margin:0;font-size:14px}.stop small{color:var(--muted)}button{border:0;border-radius:8px;padding:9px 12px;font-weight:800;cursor:pointer;background:var(--green);color:#17210f}button:hover{filter:brightness(1.08)}button.secondary{background:#2b382c;color:var(--text);border:1px solid #435343}button.danger{background:#492626;color:#ffdada;border:1px solid #784242}.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}.field{display:grid;gap:5px;margin:12px 0}.field label{font-size:12px;color:var(--muted);font-weight:700}.field input,.field textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:8px;background:#0e140f;color:var(--text);font:inherit;outline:none}.field input:focus,.field textarea:focus{border-color:var(--green)}textarea{min-height:74px;resize:vertical}.hintbox{background:#222d20;border-left:3px solid var(--orange);padding:12px;border-radius:7px;margin:10px 0;color:#e6eddf}.hintbox b{color:var(--orange);display:block;font-size:11px;letter-spacing:1px}.empty{color:var(--muted);padding:16px;text-align:center;border:1px dashed var(--line);border-radius:9px}.footer{color:#819080;text-align:center;font-size:11px;margin-top:30px}.footer b{color:var(--green)}.notice{font-size:12px;color:var(--muted);margin-top:13px}.pill{font-size:10px;color:var(--green);border:1px solid #526c43;padding:3px 6px;border-radius:5px}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:11px}.stat b{font-size:19px}.hero{padding:22px}.top{padding:12px 16px}main{padding:0 14px 40px;margin-top:18px}}
+</style>
+</head>
+<body>
+<header><div class="top"><div class="brand"><div class="logo">✦</div>JAKOB SCHNITZELJAGD</div><span class="badge">BEUREN • QUEST MODE</span></div></header>
+<main>
+<section class="hero"><div class="eyebrow">DEIN ABENTEUER BEGINNT HIER</div><h1>Finde den Schatz.<br><span style="color:var(--green)">Knack die Hinweise.</span></h1><p>Deine persönliche Schnitzeljagd in Beuren im Landkreis Esslingen. Erstelle Stationen, sammle Hinweise und verfolge deinen Fortschritt bis zum großen Finale.</p></section>
+<div class="stats"><div class="stat"><b id="totalStat">0</b><span>STATIONEN GESAMT</span></div><div class="stat"><b id="doneStat">0</b><span>GESCHAFFT</span></div><div class="stat"><b id="percentStat">0%</b><span>FORTSCHRITT</span></div></div>
+<section class="progress-card"><div class="progress-head"><span>🏆 DEIN QUEST-FORTSCHRITT</span><strong id="progressLabel">0%</strong></div><div class="track"><div class="fill" id="progressFill"></div></div></section>
+<div class="layout">
+<section class="card"><h2>🧭 Deine Stationen</h2><p class="sub">Tippe eine Station an, sobald du sie gefunden hast.</p><div class="stops" id="stopList"></div><div class="actions"><button class="secondary" id="resetBtn">↺ Fortschritt zurücksetzen</button></div><p class="notice">Tipp: Nutze nur sichere, öffentlich zugängliche Orte. Achte auf Verkehr und hole dir bei Bedarf die Begleitung eines Erwachsenen.</p></section>
+<section class="card"><h2>⚙️ Quest-Editor</h2><p class="sub">Erstelle deine eigene Route und trage Rätsel oder Tipps ein.</p>
+<form id="questForm">
+<div class="field"><label for="title">NAME DER STATION</label><input id="title" maxlength="60" placeholder="z. B. Start am Dorfplatz" required></div>
+<div class="field"><label for="place">ORT / TREFFPUNKT (optional)</label><input id="place" maxlength="100" placeholder="z. B. beim Brunnen"></div>
+<div class="field"><label for="clue">RÄTSEL ODER HINWEIS</label><textarea id="clue" maxlength="500" placeholder="Hier kommt dein Hinweis hinein …" required></textarea></div>
+<div class="field"><label for="tip">ZUSATZ-TIPP (optional)</label><textarea id="tip" maxlength="300" placeholder="Ein kleiner Tipp, falls jemand nicht weiterkommt …"></textarea></div>
+<button type="submit">＋ Station hinzufügen</button></form>
+<div id="selectedHint" class="hintbox" hidden><b>HINWEIS ZUR AUSGEWÄHLTEN STATION</b><span id="hintText"></span><div id="tipText" style="margin-top:7px;color:#c5d0bd"></div></div>
+<div class="actions"><button class="secondary" id="exportBtn">⬇ Quest exportieren</button><button class="secondary" id="importBtn">⬆ Quest importieren</button><input id="importFile" type="file" accept="application/json" hidden></div>
+<p class="notice">Deine Änderungen werden automatisch in diesem Browser gespeichert. Mit „Quest exportieren“ kannst du eine Sicherung teilen oder auf ein anderes Gerät übertragen.</p>
+</section>
+</div>
+<div class="footer">BUILT FOR ADVENTURE · DEVELOPER: <b>Miss mit Sempf</b></div>
+</main>
+<script>
+const KEY='jakob-schnitzeljagd-v1';
+let quests=[];
+try{quests=JSON.parse(localStorage.getItem(KEY)||'[]');if(!Array.isArray(quests))quests=[]}catch(e){quests=[]}
+const $=id=>document.getElementById(id);
+function save(){localStorage.setItem(KEY,JSON.stringify(quests));render()}
+function render(){
+ $('stopList').innerHTML='';
+ if(!quests.length)$('stopList').innerHTML='<div class="empty">Noch keine Stationen vorhanden.<br>Erstelle rechts deine erste Quest!</div>';
+ quests.forEach((q,i)=>{
+  const el=document.createElement('div');el.className='stop'+(q.done?' done':'');
+  const n=document.createElement('div');n.className='num';n.textContent=q.done?'✓':String(i+1);
+  const info=document.createElement('div');const h=document.createElement('h3');h.textContent=q.title;const sm=document.createElement('small');sm.textContent=q.place||'Ort nicht angegeben';info.append(h,sm);
+  const btn=document.createElement('button');btn.className=q.done?'secondary':'';btn.textContent=q.done?'Erledigt':'Gefunden';btn.onclick=()=>{q.done=!q.done;save()};
+  el.append(n,info,btn);el.onclick=e=>{if(e.target!==btn)showHint(i)};$('stopList').append(el);
+ });
+ const done=quests.filter(q=>q.done).length,pct=quests.length?Math.round(done/quests.length*100):0;
+ $('totalStat').textContent=quests.length;$('doneStat').textContent=done;$('percentStat').textContent=pct+'%';$('progressLabel').textContent=pct+'%';$('progressFill').style.width=pct+'%';
+}
+function showHint(i){const q=quests[i];$('selectedHint').hidden=false;$('hintText').textContent=q.clue;$('tipText').textContent=q.tip?'TIPP: '+q.tip:''}
+$('questForm').addEventListener('submit',e=>{e.preventDefault();quests.push({title:$('title').value.trim(),place:$('place').value.trim(),clue:$('clue').value.trim(),tip:$('tip').value.trim(),done:false});e.target.reset();$('selectedHint').hidden=true;save()});
+$('resetBtn').onclick=()=>{if(confirm('Wirklich alle Stationen wieder auf „offen“ setzen?')){quests.forEach(q=>q.done=false);save()}};
+$('exportBtn').onclick=()=>{const blob=new Blob([JSON.stringify(quests,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='jakob-schnitzeljagd-quest.json';a.click();URL.revokeObjectURL(a.href)};
+$('importBtn').onclick=()=>$('importFile').click();
+$('importFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const data=JSON.parse(await f.text());if(!Array.isArray(data)||!data.every(q=>q&&typeof q.title==='string'&&typeof q.clue==='string'))throw Error();quests=data;save();alert('Quest erfolgreich importiert!')}catch(err){alert('Die Datei konnte nicht gelesen werden. Bitte eine gültige Quest-Datei auswählen.')}e.target.value=''};
+render();
+</script>
+</body></html>
